@@ -23,31 +23,43 @@ Pour utiliser Docker, vous avez deux possibilités :
 
 * Utiliser une machine virtuelle sur laquelle Docker est installé. C’est la configuration recommandée si vous travaillez sur les PCs des labos. Vous pouvez par exemple utiliser la VM GNS3-Admin-I-2022, qui est une distribution Ubuntu sur laquelle Docker est installé. Si vous n’arrivez pas à installer Docker sur votre machine, cette option peut également vous convenir.
 * Installer Docker sur votre ordinateur personnel. Pour cela, référez-vous aux [instructions d’installation sur la documentation officielle Docker](https://docs.docker.com/get-docker/)
-1. Premier container
+## Premier container
 1.1. Hello World
 Pour vous assurer que Docker est fonctionnel sur votre poste de travail, exécutez la commande suivante :
 
-docker run hello-world
+```docker run hello-world```
 
 Pouvez-vous expliquer avec vos mots ce qui s’est passé suite à l’exécution de cette commande?
 1.2. Observer un container
 Exécutez à présent la commande :
 
-docker container ls -a
+```docker container ls -a```
 
 Retrouvez les informations suivantes sur le container lancé précédemment :
 Quel est son identifiant ?
+```54db1bc530bc```
 Quel est son nom ?
+```strange_saha```
 Quel est son état ?
-Quel est le nom de son image? Avez-vous vu au point 1.1. d’‘où cette image provenait?
+```Exited (0) 11 seconds ago```
+Quel est le nom de son image? 
+```hello-world```
+Avez-vous vu au point 1.1. d’‘où cette image provenait?
+```Pulling from library/hello-world```
 Quelle commande le container a-t-il exécuté?
 Si vous avez installer Docker Desktop, pouvez-vous retrouver ces mêmes informations dans l’interface graphique?
+```Oui```
 1.3. Les images
-docker images ls
+```docker images ls```
 
 Quelles informations voyez-vous? Quel est le lien avec ce que vous avez observé auparavant?
+<img width="439" alt="image" src="https://github.com/MorganHolsters/Admin2-2024/assets/64076952/92ea0c52-4c64-4cf4-9deb-b56397ee516e">
+```C'est les images de ce qu'on a construit auparavant, un historique des images utilisés```
 Comparez l’output de cette commande avec la vue correspondante de l’interface graphique.
+```C'est tres similaire mais je peux perform des actions sans connaitre les commandes sur la UI```
 Essayez de trouver la commande qui vous permettra de supprimer cette image. C’est une bonne idée de ne pas conserver les images non utilisées sur votre système de fichiers : même avec la mutualisation de couches, elles prennent de l’espace sur le disque!
+```First your need to stop them using 'Docker stop' then use 'Docker rm [imgid/imgname]```
+```Docker image prune``` ```The above command allows you to remove all unused images```
 2. Utiliser un container
 Nous allons à présent voir comment il est possible d’interagir avec un container. Pour cela, nous allons prendre un simple container basé sur une distribution Linux Ubuntu, et interagir avec lui comme nous le ferions dans le cas d’une machine “normale” ou d’une machine virtuelle, via un shell interactif.
 
@@ -58,7 +70,9 @@ docker run -it ubuntu bash
 
 Normalement, après téléchargement de l’image ubuntu, le container se lance et vous obtenez un “prompt” dans votre console indiquant que vous pouvez interagir avec ce container.
 
-A quoi servent les options i et tdans la commande ci-dessus?
+A quoi servent les options i et t dans la commande ci-dessus?
+```i sert a indiquer que c'est interactif et rester ouvert meme si on quitte le terminal```
+```t
 Chaque container Docker est destiné à exécuter une commande unique. Quelle est-elle dans ce cas-ci?
 Dans le container, quels sont les processus présents? Et leurs PIDs?
 Avec quel utilisateur êtes-vous loggé?
