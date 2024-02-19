@@ -1,6 +1,6 @@
-[ ] Mettre à jour le système d’exploitation
-[ ] Modifier le port d’écoute SSH par défaut. Cela vous amènera à modifier la configuration du serveur SSH : vous verrez que cela est similaire à ce que vous avez fait au premier semestre dans les TPs Admin I.
-[ ] Créer un utilisateur avec des droits restreints : vous travaillerez au quotidien de préférence à partir de cet utilisateur (principe du moindre privilège). Notes :
+- [ ] Mettre à jour le système d’exploitation
+- [ ] Modifier le port d’écoute SSH par défaut. Cela vous amènera à modifier la configuration du serveur SSH : vous verrez que cela est similaire à ce que vous avez fait au premier semestre dans les TPs Admin I.
+- [ ] Créer un utilisateur avec des droits restreints : vous travaillerez au quotidien de préférence à partir de cet utilisateur (principe du moindre privilège). Notes :
 [ ] Ajoutez ce nouvel utilisateur au groupe “docker” pour vous faciliter la vie par la suite.
 [ ] Vérifiez bien que ce nouvel utilisateur peut se connecter en SSH avant d’effectuer l’étape suivante!
 [ ] Désactiver l’accès SSH de l’utilisateur root
