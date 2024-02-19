@@ -1,4 +1,4 @@
-- [ ] Mettre à jour le système d’exploitation
+- [x] Mettre à jour le système d’exploitation
 > sudo apt update
 > Sudo apt upgrade -y
 - [ ] Modifier le port d’écoute SSH par défaut. Cela vous amènera à modifier la configuration du serveur SSH : vous verrez que cela est similaire à ce que vous avez fait au premier semestre dans les TPs Admin I.
